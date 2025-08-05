@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Grocy Products Setup",
+        "description": "Enter your Grocy API details",
+        "data": {
+          "url": "API URL",
+          "api_key": "API Key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the Grocy API",
+      "unknown": "Unexpected error occurred"
+    }
+  }
+}

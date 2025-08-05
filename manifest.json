@@ -1,0 +1,10 @@
+{
+  "domain": "grocy_products",
+  "name": "Grocy Products",
+  "documentation": "https://github.com/yourname/homeassistant-grocy-products",
+  "requirements": ["requests"],
+  "version": "0.1",
+  "codeowners": ["@your_github_username"],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}
